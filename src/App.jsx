@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowRight, CheckCircle2, Cpu, Sparkles } from 'lucide-react'
 
-const LAUNCH_DATE = new Date('2026-12-01T00:00:00')
+const LAUNCH_DATE = new Date('2026-12-05T00:00:00')
 
 function getTimeRemaining() {
   const now = new Date()
