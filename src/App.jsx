@@ -24,8 +24,8 @@ function CountdownCard({ value, label }) {
   const formatted = String(value).padStart(2, '0')
 
   return (
-    <div className="group relative flex flex-col items-center justify-center rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-6 backdrop-blur-xl transition-all duration-300 hover:border-cyan-400/40 hover:bg-white/[0.05] sm:px-8 sm:py-8">
-      <div className="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-b from-cyan-500/10 via-transparent to-indigo-500/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+    <div className="group relative flex flex-col items-center justify-center rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-6 backdrop-blur-xl transition-all duration-300 hover:border-red-400/40 hover:bg-white/[0.05] sm:px-8 sm:py-8">
+      <div className="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-b from-red-500/10 via-transparent to-rose-500/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
       <span className="font-mono-num relative bg-gradient-to-b from-white via-slate-100 to-slate-400 bg-clip-text text-4xl font-bold tracking-tight text-transparent sm:text-6xl">
         {formatted}
       </span>
@@ -60,13 +60,13 @@ export default function App() {
     <div className="relative flex min-h-screen flex-col justify-between overflow-hidden bg-[#030712] text-slate-100">
       {/* Ambient futuristic background */}
       <div className="bg-grid-pattern pointer-events-none absolute inset-0" />
-      <div className="pointer-events-none absolute -top-40 left-1/2 h-[500px] w-[700px] -translate-x-1/2 rounded-full bg-cyan-500/15 blur-[140px]" />
-      <div className="pointer-events-none absolute -bottom-40 right-1/4 h-[420px] w-[560px] rounded-full bg-indigo-600/15 blur-[140px]" />
+      <div className="pointer-events-none absolute -top-40 left-1/2 h-[500px] w-[700px] -translate-x-1/2 rounded-full bg-red-500/15 blur-[140px]" />
+      <div className="pointer-events-none absolute -bottom-40 right-1/4 h-[420px] w-[560px] rounded-full bg-rose-600/15 blur-[140px]" />
 
       {/* Header */}
       <header className="relative z-10 mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-6">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-cyan-400/30 bg-cyan-500/10 text-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.2)]">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-red-400/30 bg-red-500/10 text-red-400 shadow-[0_0_20px_rgba(239,68,68,0.2)]">
             <Cpu className="h-5 w-5" />
           </div>
           <div>
@@ -80,24 +80,24 @@ export default function App() {
         </div>
 
         <div className="hidden items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs font-medium text-slate-300 backdrop-blur-md sm:flex">
-          <Sparkles className="h-3.5 w-3.5 text-cyan-400" />
+          <Sparkles className="h-3.5 w-3.5 text-red-400" />
           <span>Student Entrepreneurship Initiative</span>
         </div>
       </header>
 
       {/* Main Hero + Countdown */}
       <main className="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center px-6 py-12 text-center">
-        <div className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-cyan-400/25 bg-cyan-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-cyan-300 backdrop-blur-md">
+        <div className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-red-400/25 bg-red-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-red-300 backdrop-blur-md">
           <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan-400 opacity-75" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-cyan-400" />
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-red-400 opacity-75" />
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-red-400" />
           </span>
           Launching December 1, 2026
         </div>
 
         <h1 className="font-display bg-gradient-to-b from-white via-slate-100 to-slate-400 bg-clip-text text-4xl font-bold tracking-tight text-transparent sm:text-6xl md:text-7xl">
-          The Future of Student{' '}
-          <span className="bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent">
+          The Past of Student{' '}
+          <span className="bg-gradient-to-r from-red-400 to-rose-400 bg-clip-text text-transparent">
             Entrepreneurship
           </span>
         </h1>
@@ -112,8 +112,8 @@ export default function App() {
 
         {/* Countdown */}
         {isLaunched ? (
-          <div className="mt-12 rounded-2xl border border-cyan-400/30 bg-cyan-500/10 px-8 py-6 backdrop-blur-xl">
-            <p className="font-display text-2xl font-bold text-cyan-300 sm:text-3xl">
+          <div className="mt-12 rounded-2xl border border-red-400/30 bg-red-500/10 px-8 py-6 backdrop-blur-xl">
+            <p className="font-display text-2xl font-bold text-red-300 sm:text-3xl">
               We Are Live!
             </p>
             <p className="mt-1 text-sm text-slate-300">
@@ -150,7 +150,7 @@ export default function App() {
               />
               <button
                 type="submit"
-                className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-500 px-5 py-2.5 text-sm font-semibold text-white shadow-[0_0_24px_rgba(34,211,238,0.25)] transition-all hover:brightness-110 active:scale-[0.98]"
+                className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-red-500 to-rose-600 px-5 py-2.5 text-sm font-semibold text-white shadow-[0_0_24px_rgba(239,68,68,0.25)] transition-all hover:brightness-110 active:scale-[0.98]"
               >
                 <span>Notify Me</span>
                 <ArrowRight className="h-4 w-4" />
